@@ -1,52 +1,46 @@
-<!DOCTYPE html>
-<html lang="es">
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Responsive Pepsi Website Landing Page</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore the Pepsi range and discover your favourite flavour.">
+<meta name="theme-color" content="#0046be">
+<title>Pepsi — Find your flavour</title>
+<link rel="stylesheet" href="homepage.css">
+<script src="homepage.js" defer></script>
 </head>
 <body>
-    <section class="sec">
-        <header>
-            <a href="#"><img src="img/logo.png" class="logo"></a>
-            <div class="toggleMenu" onclick="menuToggle();"></div>
-            <ul class="navigation">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="store.html">Store</a></li>
-                <li><a href="whats-new.html">What's New</a></li>
-                <li><a href="newsletter.html">Newsletter</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </header>
-        <div class="content">
-            <div class="textBox">
-                <h2>That's What<br><span>I like</span></h2>
-                <p>
-                Experience the Future of Flavor with PepsiCo! Discover innovative web solutions tailored for PepsiCo's dynamic world. Dive into our portfolio and witness the intersection of taste and technology. Elevate your digital experience with PepsiCo's cutting-edge solutions!
-                </p>
-                <div class="cta">
-                    <a href="store.html">Visit Store</a>
-                    <a class="secondary" href="about.html">Learn More</a>
-                </div>
-            </div>
-            <div class="imgBox">
-                <img src="img/pepsi001.png" class="pepsi">
-            </div>
-        </div>
-        <ul class="thumb">
-            <li><img src="img/pepsi001.png" onclick="imgSlider('img/pepsi001.png');changeBgColor('#0062be')"></li>
-            <li><img src="img/pepsi002.png" onclick="imgSlider('img/pepsi002.png');changeBgColor('#e60c2c')"></li>
-            <li><img src="img/pepsi003.png" onclick="imgSlider('img/pepsi003.png');changeBgColor('#1e1e1e')"></li>
-        </ul>
-        <ul class="sci">
-            <li><a href="#"><img src="img/facebook.png"></a></li>
-            <li><a href="#"><img src="img/twitter.png"></a></li>
-            <li><a href="https://www.instagram.com/pepsico/"><img src="img/instagram.png"></a></li>
-        </ul>
-    </section>
-
-
-    <script src="app.js"></script>
+<a class="skip" href="#main">Skip to content</a>
+<div class="stage" id="stage" data-flavour="original">
+<header class="header shell">
+<a href="index.html" aria-label="Pepsi home"><img class="logo" src="img/logo.png" alt="Pepsi" width="56" height="56"></a>
+<nav aria-label="Main navigation">
+<a href="store.html">Products</a>
+<a href="whats-new.html">What's new</a>
+<a href="about.html">About</a>
+</nav>
+<a class="contact" href="contact.html">Contact <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main" class="shell">
+<section class="hero" aria-labelledby="headline">
+<div class="copy">
+<p class="eyebrow">01 / THE PEPSI COLLECTION</p>
+<h1 id="headline">THIRST<br>FOR MORE.</h1>
+<p id="description" aria-live="polite">The original Pepsi. Bold cola taste, unmistakable refreshment.</p>
+<a class="cta" href="store.html">Explore products <span aria-hidden="true">↗</span></a>
+</div>
+<div class="visual"><span class="backdrop" aria-hidden="true">PEPSI</span><img id="product" src="img/pepsi001.png" alt="Pepsi Original can" fetchpriority="high"></div>
+</section>
+<section class="selector" aria-label="Choose your Pepsi">
+<p class="eyebrow">FIND YOUR FLAVOUR</p>
+<div class="choices" role="group" aria-label="Pepsi flavours">
+<button type="button" data-choice="original" aria-pressed="true"><img src="img/pepsi001.png" alt="">Original</button>
+<button type="button" data-choice="diet" aria-pressed="false"><img src="img/pepsi002.png" alt="">Diet Pepsi</button>
+<button type="button" data-choice="zero" aria-pressed="false"><img src="img/pepsi003.png" alt="">Zero Sugar</button>
+</div>
+</section>
+</main>
+</div>
+<footer class="shell footer"><span>PEPSI / CONCEPT PROJECT</span><a href="newsletter.html">Newsletter</a><a href="contact.html">Get in touch</a></footer>
 </body>
 </html>
